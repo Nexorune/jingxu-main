@@ -1,0 +1,33 @@
+# Local system and editor files
+.DS_Store
+.Spotlight-V100
+.Trashes
+.vscode/
+.claude/
+dev/
+.codex/
+
+# Dependencies and build caches
+node_modules/
+.next/
+out/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+
+# Credentials and local runtime data (keep templates)
+.env
+.env.*
+!.env.example
+!.env.sample
+config.yaml
+*.pem
+*.key
+logs/
+*.log
+temp/
+code.bak/
